@@ -1,0 +1,74 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #000;
+  color: white;
+}
+
+#canvas-container {
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+#loading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  font-size: 1.5rem;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 8px;
+  backdrop-filter: blur(5px);
+  pointer-events: none;
+  transition: opacity 0.5s;
+}
+
+#fullscreen-btn {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  z-index: 5;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+#fullscreen-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+/* Customizing lil-gui */
+.lil-gui { 
+  --background-color: rgba(20, 20, 30, 0.8);
+  --text-color: #eee;
+  --title-background-color: #2a2a35;
+  --widget-color: #444;
+  --hover-color: #555;
+  --focus-color: #666;
+  --number-color: #2cc9ff;
+  --string-color: #a2ff00;
+  backdrop-filter: blur(4px);
+}
+
+.lil-gui.root {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 5;
+}
